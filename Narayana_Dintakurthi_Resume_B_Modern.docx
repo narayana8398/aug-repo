@@ -1,0 +1,83 @@
+Sri Venkata Lakshmi Narayana Dintakurthi
+Hyderabad, India  
+Phone: +91 9441089013
+Email: dsvlnarayana98@gmail.com
+LinkedIn: Narayana Dintakurthi
+
+Professional Summary
+Versatile Senior Systems Engineer with 3+ years of experience spanning DevOps, Cloud Infrastructure Automation, and Web Application Development. Skilled in designing and implementing CI/CD pipelines, container orchestration, infrastructure provisioning, and monitoring solutions to optimize performance and reduce costs. Adept at building secure, scalable web applications with Wavemaker, JavaScript, and REST API integration. Strong background in Agile delivery, troubleshooting, and cross‑functional collaboration, ensuring high‑quality software and infrastructure delivery with zero‑downtime deployments.
+
+Professional Experience
+Senior Systems Engineer
+Project 1: DevOps & Cloud Infrastructure Automation  
+January 2023 – Present | Hyderabad
+
+Designed and implemented advanced DevOps practices to streamline CI/CD pipelines, container orchestration, monitoring, and secure deployments across AWS environments.
+
+Automated CI/CD pipelines using Jenkins, Git, and Maven, reducing release time by 30%.
+
+Built scalable infrastructure with Terraform for consistent AWS resource provisioning.
+
+Containerized applications with Docker, enabling faster deployments in microservices architecture.
+
+Deployed and managed Kubernetes clusters with high availability and fault tolerance.
+
+Configured Prometheus and Grafana dashboards, reducing incident response time by 40%.
+
+Orchestrated blue‑green and canary deployments for zero‑downtime upgrades.
+
+Integrated security checks and vulnerability scanning into CI/CD pipelines.
+
+Optimized Kubernetes resource usage, improving performance and reducing costs.
+
+Project 2: Wealth Management System Portal (Wavemaker)  
+January 2023 – Present | Hyderabad
+
+Developed a secure, efficient online banking platform leveraging Wavemaker Studio to enable users to manage financial activities, view account information, and utilize core banking services.
+
+Built user‑friendly UI components to enhance customer interaction.
+
+Integrated REST APIs for seamless communication with backend services.
+
+Participated in design discussions, implementation, and end‑to‑end project lifecycle.
+
+Conducted code reviews to improve quality and maintain standards.
+
+Resolved bugs identified by QA, ensuring stable releases.
+
+Collaborated with team members to address accessibility issues.
+
+Maintained documentation for code changes and enhancements.
+
+Performed unit testing and documented troubleshooting steps.
+
+Participated in Agile sprint planning and prioritization.
+
+Technical Skills
+Methodologies: SDLC, Agile/Scrum & Waterfall
+
+Cloud Platform: AWS (EC2, S3, VPC, IAM, SNS, ASG & ELB)
+
+SCM: Git, GitHub & BitBucket
+
+Build Tool: Maven
+
+CI/CD: Jenkins & AWS Code Pipeline
+
+Containerisation: Docker & Kubernetes
+
+IAAC: Terraform
+
+Configuration Management: Ansible
+
+Monitoring: Prometheus & Grafana, Datadog, CloudWatch
+
+Database: AWS RDS (MySQL)
+
+Scripting: Bash
+
+Security: Sonar, Trivy & OWASP
+
+Education
+Bachelor of Technology (B.Tech) – 76.49%
+Vasireddy Venkatadri Institute of Technology, Guntur (2015–2019)
